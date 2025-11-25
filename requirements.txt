@@ -1,0 +1,7 @@
+lancedb
+sentence_transformers==3.2.1
+rank_bm25
+transformers
+streamlit-pdf-viewer
+jsonlines
+openpyxl
